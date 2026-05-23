@@ -1,0 +1,527 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        *{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    height: auto;
+    width: 100%;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    color: white;
+    background-color: black;
+    padding: 20px;
+    height: auto;
+}
+
+.logo{
+    color: white;
+    font-size: 20px;
+    font-family: 'Courier New', Courier, monospace;
+}
+.logo:hover{
+    transform: scale(1.1) ;
+}
+
+nav ul{
+    list-style: none;
+    gap: 20px;
+    display: flex;
+}
+nav a{
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    
+}
+
+nav a:hover{
+    color: magenta;
+    text-decoration: underline;
+    transition: 0.5s;
+}
+#btn-1{
+    font-size: 20px;
+    border-radius: 10px;
+    border: 1px solid black;
+    padding: 10px;
+    transition: 0.3s ease-in-out;
+
+}
+#btn-1:hover{
+    background-color: magenta;
+    transform: scale(1.03);
+}
+
+section{
+     min-height: 100vh;
+    padding: 8rem 12%;
+    width: 100%;
+    position: relative;
+}
+
+.about-section{
+    margin: auto;
+    display: flex;
+    align-items: center;
+    gap: 40px; 
+   
+}
+.about-box{
+    animation:  abdul 2s linear;
+
+}
+@keyframes abdul{
+    from{
+        opacity: 0;
+        transform: translatex(30%);
+    }
+    to{
+        opacity: 1;
+        transform: translatex(1px);
+    }
+}
+.btn-group{
+    display: flex;
+    gap: 15px;
+}
+
+.btn{
+    border-radius: 3rem;
+    padding: 0.5rem 1.5rem;
+    border: 2px black solid;
+    cursor: pointer;
+    font-weight: 500;
+    text-wrap: nowrap;
+    transition: 0.2s ease-in-out;
+}
+.btn:hover {
+    background-color: black;
+    color: white;
+}
+.typing-text{
+    border-right: 4px solid black;
+    white-space: nowrap;
+    overflow: hidden;
+    width: 0;
+    animation: typing 4s steps(30) forwards, blink 0.7s infinite;
+}
+@keyframes typing{
+    to{
+        width: 310px;
+    }
+}
+@keyframes blink{
+    50%{
+        border-color: transparent;
+    }
+}
+.skill-section{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.skills{
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 0 10px magenta;
+    padding: 20px;
+    width: 220px;
+    flex-direction: column;
+    text-align: center;
+    transition: 0.5s;
+    flex-wrap: wrap;
+    text-align: justify;
+}
+.skills:hover{
+    transform: translate(-6px);
+    box-shadow:  0 0 20px black;
+    background-color: magenta;
+    color: white;
+
+}
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.project-card {
+    padding: 3rem 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 1.5rem;
+    border: 2px solid black;
+    border-radius: 3rem;
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+}
+
+.project-card:hover {
+    background-color: magenta;
+    color: white;
+    transform: translateY(-10px)scale(1.02);
+}
+
+.project-card img {
+    width: 21vw;
+    border-radius: 0.5rem;
+}
+
+.project-card:hover .btn {
+    border: 2px solid white;
+    color: white;
+}
+
+.project-card:hover .btn:hover {
+    border: 2px solid white;
+    background-color: magenta;
+    color: black;
+}
+
+.project-card h3 {
+    font-size: 2rem;
+    font-weight: 500;
+}
+.contact-section{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin: auto;
+    height: auto;
+    width: 300px;
+    border-radius: 10px;
+    padding: 20px;
+    background-color: magenta;
+}
+.contact-section label{
+    display: block;
+    margin-top: 10px;
+    font-size: 18px;
+}
+.contact-section input, .contact-section textarea{
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border:  solid 1px red;
+    border-radius: 5px;
+    box-shadow: 0 0 14px rgb(235, 89, 228);
+    animation: zaid 2s linear;
+}
+#btn-send{
+    background-color: rgb(143, 34, 129);
+    color: white;
+    display: block;
+    margin: 15px auto;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    width: 100px;
+    text-align: center;
+}
+#btn-send:hover{
+    background-color: rgb(233, 9, 203);
+}
+
+footer {
+    bottom: 0;
+    left: 0;
+    height: 10rem;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    align-items: center;
+    justify-content: center;
+}
+
+footer ul {
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+}
+
+footer ul li a {
+    color: black;
+    font-weight: 600;
+}
+
+.copyright {
+    font-size: 300;
+    margin-top: 2rem;
+}
+
+@media (max-width:1280px) {
+    header {
+        padding: 1rem 2rem;
+        gap: 2rem;
+    }
+
+    .about .about-container {
+        gap: 3rem;
+    }
+
+    .experience-info {
+        flex-direction: column;
+    }
+
+}
+
+@media (max-width:768px) {
+    header {
+        gap: 1rem;
+        padding: 1rem 1rem;
+    }
+
+    header .logo {
+        font-size: 1rem;
+    }
+
+    header .visit-btn {
+        display: none;
+    }
+
+    .about-container {
+        flex-direction: column;
+    }
+
+    .grid {
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .project-card img {
+        width: 60vw;
+    }
+
+    .experience-info img {
+        width: 70vw;
+    }
+}
+
+@media (max-width:600px) {
+    header #menu-icon {
+        display: block;
+    }
+
+    .nav-links {
+        position: absolute;
+        top: 100%;
+        margin-top: 1rem;
+        width: 100%;
+        padding: 1rem;
+        color: white;
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        background-color: rgba(0, 0, 0, 0.9);
+        border-radius: 3rem;
+        display: none;
+    }
+
+    .nav-links li {
+        margin-top: 1.5rem;
+        padding: 1rem;
+    }
+
+    .nav-links.active {
+        display: block;
+    }
+
+    header {
+        padding: 1rem 5rem;
+        gap: 8rem;
+        left: px;
+    }
+
+    header .logo {
+        font-size: 1.5rem;
+    }
+
+    .about-container img {
+        width: 80vw;
+    }
+
+    .project-card img {
+        width: 60vw;
+    }
+
+    footer ul {
+        gap: 1rem;
+    }
+}
+
+    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+    <nav>
+        <div class="logo"> My Portfolio</div>
+        <ul>
+            <li><a href="#about">About</a></li>
+             <li><a href="#skill">Skills</a></li>
+            <li><a href="#project">Project</a></li>
+            <li><a href="#contact">Contact</a></li>
+
+        </ul>
+        <button id="btn-1">Join us</button>
+    </nav>
+
+    <section id="about">
+    <div class="about-section">
+        
+                    <img src="./images/8ec7992b-cdfc-439c-a4a8-91159298311e_removalai_preview.png" alt="" style="width: 300px; height: 350px;">
+        <div class="about-box">
+                    <h3>Hi i am</h3><br>
+                    <div class="typing-text">
+        <h1 style="color: magenta;">Abdul Jabbar Gopang</h1><br>
+        </div>
+        <span>Frontend Developer</span><br>
+        <h3>I am a student and a web development learner.
+        I am focused on improving my skills and building projects.</h3><br>
+                <div class="btn-group">
+                    <div class="btn" id="download-cv"><a href="./images/Black White Minimalist CV Resume (1).png" alt="" style="text-decoration: none; color: magenta;">download-cv</a> </div>
+                    <div class="btn"><a href="#contact" style="color: magenta; text-decoration: none;">Contact</a></div>
+                </div></div>
+    </div>
+    </div>
+    </section>
+    <br><br><br><br>
+    <section id="skill">
+                    <section class="menu">
+        <h1 style="text-align: center; margin-top: 10px;">Skills</h1>
+        <div class="skill-section">
+            <div class="skills">
+                <h1>HTML</h1>
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Optio quas iure ut vero necessitatibus voluptatem quae ipsum nemo consequatur repellendus, odit, unde porro magnam a similique? Doloremque laudantium dignissimos consequatur.</p>
+            </div>
+            <div class="skills">
+                <h1>CSS</h1>
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Optio quas iure ut vero necessitatibus voluptatem quae ipsum nemo consequatur repellendus, odit, unde porro magnam a similique? Doloremque laudantium dignissimos consequatur.</p>
+            </div>
+            <div class="skills">
+                <h1>Bootstrap</h1>
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Optio quas iure ut vero necessitatibus voluptatem quae ipsum nemo consequatur repellendus, odit, unde porro magnam a similique? Doloremque laudantium dignissimos consequatur.</p>
+            </div>
+                    </section>
+
+            <div class="skill-section">
+
+            <div class="skills">
+                <h1>JAVASCRIPT</h1>
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Optio quas iure ut vero necessitatibus voluptatem quae ipsum nemo consequatur repellendus, odit, unde porro magnam a similique? Doloremque laudantium dignissimos consequatur.</p>
+            </div>
+            <div class="skills">
+                <h1>REACT</h1>
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Optio quas iure ut vero necessitatibus voluptatem quae ipsum nemo consequatur repellendus, odit, unde porro magnam a similique? Doloremque laudantium dignissimos consequatur.</p>
+            </div>
+        </div>
+
+    </section>
+    <br><br><br>
+        <section class="project" id="project">
+        <h1 class="section-title" style="text-align: center;">Recent Projects</h1>
+        <div class="projects-grid">
+            <div class="project-card">
+                <img src="./images/hass.png" alt="">
+                <h3>Haas University</h3>
+                <p> <b>Description:</b> Responsive university website layout; work in progress with improvements coming
+                    soon. <br>
+                    <b>Tech:</b> HTML, CSS, Bootstrap
+                </p>
+                <div class="btn-group">
+                    <div class="btn ">Live demo</div>
+                    <div class="btn"
+                        data-link="https://github.com/abjabbargopang-stack/Counter-system">
+                        Github Repo</div>
+                </div>
+            </div>
+            <div class="project-card">
+                <img src="./images/Black White Minimalist CV Resume (1).png" alt="">
+                <h3>Resume Builder</h3>
+                <p><b>Description:</b> Fully responsive Resume Builder where users can enter their info to generate a
+                    professional resume. <br>
+                    <b>Tech:</b> HTML, CSS, JavaScript
+                </p>
+                <div class="btn-group">
+                    <div class="btn" data-link="">Live demo</div>
+                    <div class="btn"
+                        data-link="https://github.com/abjabbargopang-stack/Counter-system">
+                        Github Repo</div>
+                </div>
+            </div>
+            <div class="project-card">
+                <img src="./images/inprogress.png" alt="">
+                <h3>Pak Website</h3>
+                <p><b>Description:</b> Simple website layout using modern technologies; full features coming soon. <br>
+                    <b>Tech:</b> HTML, CSS, JS, Tailwind (fully responsive)
+                </p>
+                <div class="btn-group">
+                    <div class="btn">Live demo</div>
+                    <div class="btn">Github Repo</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <br><br><br>
+       <section id="contact">
+        <h1 style="text-align: center;">Get in Touch</h1>
+        <div class="contact-section">
+            <div class="contact">
+            <label>Name</label>
+            <input type="text" placeholder="enter the name">
+    <br>
+            <label>Number</label>
+            <input type="number" placeholder="enter the Number">
+<br>
+            <label>email</label>
+            <input type="email" placeholder="enter the Email">
+        <br>
+            <label>Message</label>
+            <textarea id="message" name="message" required></textarea>
+            <br>
+            <button id="btn-send">Send</button>
+        </div>
+        </div>
+       </section>
+       <br><br><br>
+       
+    <footer>
+        <ul>
+            <li>
+                <a href="#about">About</a>
+            </li>
+            <li>
+                <a href="#experience">Experience</a>
+            </li>
+            <li>
+                <a href="#projects">Projects</a>
+            </li>
+                        <li><a href="#Certificates">Certificate</a></li>
+
+            <li>
+                <a href="#contact">Contact</a>
+            </li>
+        </ul>
+        <hr>
+        <p class="copyright">All Rights Reserved | Abdul JABBAR</p>
+    </footer>
+</body>
+</html>
